@@ -1,11 +1,11 @@
 {
     "dependencies": [
-        "DataFlex-dev/Web UI FlexTron#1.0.56",
+        "DataFlex-dev/Web UI FlexTron#1.0.58",
         "DataFlex-dev/Web UI Material Theme#1.0.4",
         {
             "source": "https://github.com/NilsSve/Library-RDCFlexTron.git",
             "sws": "RDC-FlexTron-Library.sws",
-            "version": "0.9.41"
+            "version": "0.9.44"
         }
     ],
     "description": "The RDCFlexTron library at work: a themed FlexTron host, the markup builders and icons, a modal panel and the Dark / Light / Follow Windows choice.",
